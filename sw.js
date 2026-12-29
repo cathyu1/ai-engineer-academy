@@ -1,6 +1,6 @@
 // AI Engineer Academy service worker: network-first for the page (so updates
 // show up), cache fallback so the site still opens offline.
-const CACHE = 'ai-academy-v2';
+const CACHE = 'ai-academy-v3';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', event => {
